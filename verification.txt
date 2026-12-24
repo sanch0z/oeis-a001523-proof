@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Reid.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reid.reid_via_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reid.reid_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reid.reid' depends on axioms: [propext, Classical.choice, Quot.sound]
+59b93cba9b4d63f4688bd162a3b8896c83588e5b4967e6ca5ccbe0c5ed261487  Reid.lean
